@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets
+.env
+
+# Data, models and indexes (reproducible via the CLI)
+data/*
+!data/eval/
+!data/eval/**
+reports/**/runs/
+reports/**/latest.md
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

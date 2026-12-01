@@ -1,0 +1,7 @@
+[server]
+# Local runs stay on this machine; docker-compose passes --server.address=0.0.0.0 explicitly.
+address = "127.0.0.1"
+port = 8501
+
+[browser]
+gatherUsageStats = false
